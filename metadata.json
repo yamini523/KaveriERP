@@ -1,0 +1,6 @@
+{
+  "name": "KaveriERP - Order-to-Audit Manufacturing ERP",
+  "description": "Order-to-Audit Manufacturing ERP for South Indian food production connecting sales, purchases, inventory ledger, BOM production, costing, GST invoicing, payments, and audit reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

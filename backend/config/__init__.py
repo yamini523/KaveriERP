@@ -1,0 +1,1 @@
+# KaveriERP Django Project Configuration
